@@ -1,5 +1,5 @@
 
-# 📌 Pinpoint Developer Documentation
+# 📌 Pinpoint Developer Guide
 
 ## 📚 Table of Contents
 - [Overview](#overview)
